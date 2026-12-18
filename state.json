@@ -1,253 +1,253 @@
 {
   "GARAN.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:28 UTC"
+    "last_checked": "2026-12-18 18:27:24 UTC"
   },
   "AKBNK.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:28 UTC"
+    "last_checked": "2026-12-18 18:27:25 UTC"
   },
   "ISCTR.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:29 UTC"
+    "last_checked": "2026-12-18 18:27:25 UTC"
   },
   "YKBNK.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:30 UTC"
+    "last_checked": "2026-12-18 18:27:26 UTC"
   },
   "VAKBN.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:30 UTC"
+    "last_checked": "2026-12-18 18:27:27 UTC"
   },
   "HALKB.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:31 UTC"
+    "last_checked": "2026-12-18 18:27:27 UTC"
   },
   "TSKB.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:32 UTC",
+    "last_checked": "2026-12-18 18:27:28 UTC",
     "last_signal": "BUY"
   },
   "KCHOL.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:32 UTC"
+    "last_checked": "2026-12-18 18:27:28 UTC"
   },
   "SAHOL.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:33 UTC"
+    "last_checked": "2026-12-18 18:27:29 UTC"
   },
   "SISE.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:34 UTC"
+    "last_checked": "2026-12-18 18:27:30 UTC"
   },
   "DOAS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:34 UTC"
+    "last_checked": "2026-12-18 18:27:30 UTC"
   },
   "ALARK.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:35 UTC",
+    "last_checked": "2026-12-18 18:27:31 UTC",
     "last_signal": "SELL"
   },
   "ENKAI.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:35 UTC",
+    "last_checked": "2026-12-18 18:27:32 UTC",
     "last_signal": "BUY"
   },
   "TAVHL.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:36 UTC"
+    "last_checked": "2026-12-18 18:27:32 UTC"
   },
   "EREGL.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:37 UTC",
+    "last_checked": "2026-12-18 18:27:33 UTC",
     "last_signal": "SELL"
   },
   "KRDMD.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:37 UTC"
+    "last_checked": "2026-12-18 18:27:33 UTC"
   },
   "ISDMR.IS": {
-    "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:40 UTC"
+    "volume_alert_active": true,
+    "last_checked": "2026-12-18 18:27:36 UTC"
   },
   "TUPRS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:40 UTC"
+    "last_checked": "2026-12-18 18:27:36 UTC"
   },
   "PETKM.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:41 UTC"
+    "last_checked": "2026-12-18 18:27:37 UTC"
   },
   "AYGAZ.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:41 UTC"
+    "last_checked": "2026-12-18 18:27:38 UTC"
   },
   "GUBRF.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:42 UTC"
+    "last_checked": "2026-12-18 18:27:38 UTC"
   },
   "AKSEN.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:43 UTC"
+    "last_checked": "2026-12-18 18:27:39 UTC"
   },
   "ODAS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:43 UTC"
+    "last_checked": "2026-12-18 18:27:40 UTC"
   },
   "ZOREN.IS": {
-    "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:44 UTC",
+    "volume_alert_active": true,
+    "last_checked": "2026-12-18 18:27:40 UTC",
     "last_signal": "BUY"
   },
   "ENJSA.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:45 UTC"
+    "last_checked": "2026-12-18 18:27:41 UTC"
   },
   "ASELS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:45 UTC"
+    "last_checked": "2026-12-18 18:27:42 UTC"
   },
   "THYAO.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:46 UTC"
+    "last_checked": "2026-12-18 18:27:42 UTC"
   },
   "TTKOM.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:46 UTC"
+    "last_checked": "2026-12-18 18:27:43 UTC"
   },
   "TCELL.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:47 UTC"
+    "last_checked": "2026-12-18 18:27:44 UTC"
   },
   "LOGO.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:48 UTC"
+    "last_checked": "2026-12-18 18:27:44 UTC"
   },
   "NETAS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:48 UTC"
+    "last_checked": "2026-12-18 18:27:45 UTC"
   },
   "BIMAS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:49 UTC",
+    "last_checked": "2026-12-18 18:27:45 UTC",
     "last_signal": "SELL"
   },
   "MGROS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:50 UTC"
+    "last_checked": "2026-12-18 18:27:46 UTC"
   },
   "SOKM.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:50 UTC"
+    "last_checked": "2026-12-18 18:27:47 UTC"
   },
   "VESTL.IS": {
-    "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:51 UTC"
+    "volume_alert_active": true,
+    "last_checked": "2026-12-18 18:27:47 UTC"
   },
   "ARCLK.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:52 UTC"
+    "last_checked": "2026-12-18 18:27:48 UTC"
   },
   "TTRAK.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:52 UTC"
+    "last_checked": "2026-12-18 18:27:49 UTC"
   },
   "ULKER.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:53 UTC"
+    "last_checked": "2026-12-18 18:27:49 UTC"
   },
   "CCOLA.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:53 UTC",
+    "last_checked": "2026-12-18 18:27:50 UTC",
     "last_signal": "BUY"
   },
   "AEFES.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:54 UTC"
+    "last_checked": "2026-12-18 18:27:51 UTC"
   },
   "TATGD.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:55 UTC"
+    "last_checked": "2026-12-18 18:27:51 UTC"
   },
   "KENT.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:55 UTC"
+    "last_checked": "2026-12-18 18:27:52 UTC"
   },
   "CIMSA.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:56 UTC"
+    "last_checked": "2026-12-18 18:27:52 UTC"
   },
   "AKCNS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:57 UTC"
+    "last_checked": "2026-12-18 18:27:53 UTC"
   },
   "BUCIM.IS": {
-    "volume_alert_active": true,
-    "last_checked": "2026-12-18 13:44:58 UTC"
+    "volume_alert_active": false,
+    "last_checked": "2026-12-18 18:27:54 UTC"
   },
   "EKGYO.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:58 UTC"
+    "last_checked": "2026-12-18 18:27:54 UTC"
   },
   "ISGYO.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:59 UTC"
+    "last_checked": "2026-12-18 18:27:55 UTC"
   },
   "TRGYO.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:44:59 UTC"
+    "last_checked": "2026-12-18 18:27:56 UTC"
   },
   "TURSG.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:00 UTC"
+    "last_checked": "2026-12-18 18:27:56 UTC"
   },
   "ANHYT.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:01 UTC"
+    "last_checked": "2026-12-18 18:27:57 UTC"
   },
   "AGESA.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:01 UTC"
+    "last_checked": "2026-12-18 18:27:57 UTC"
   },
   "FROTO.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:02 UTC"
+    "last_checked": "2026-12-18 18:27:58 UTC"
   },
   "TOASO.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:03 UTC"
+    "last_checked": "2026-12-18 18:27:59 UTC"
   },
   "SASA.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:03 UTC"
+    "last_checked": "2026-12-18 18:27:59 UTC"
   },
   "ASTOR.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:04 UTC"
+    "last_checked": "2026-12-18 18:28:00 UTC"
   },
   "MAVI.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:05 UTC"
+    "last_checked": "2026-12-18 18:28:01 UTC"
   },
   "PGSUS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:05 UTC"
+    "last_checked": "2026-12-18 18:28:01 UTC"
   },
   "TKFEN.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:06 UTC"
+    "last_checked": "2026-12-18 18:28:02 UTC"
   },
   "HEKTS.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:06 UTC"
+    "last_checked": "2026-12-18 18:28:02 UTC"
   },
   "KARSN.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:07 UTC"
+    "last_checked": "2026-12-18 18:28:03 UTC"
   },
   "OTKAR.IS": {
     "volume_alert_active": false,
-    "last_checked": "2026-12-18 13:45:08 UTC"
+    "last_checked": "2026-12-18 18:28:04 UTC"
   }
 }
